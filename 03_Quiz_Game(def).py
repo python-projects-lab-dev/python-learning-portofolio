@@ -4,7 +4,7 @@ def ask_question(question,correct_anwser):
         return True
     else:
         print('Wrong') 
-        print("The correct anwser is :",sosti_apantisi)
+        print("The correct anwser is :",correct_anwser)
         return False
 
 tries = 0
